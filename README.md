@@ -1,7 +1,4 @@
 
-# Navigate to the project directory:
-``` cd Cucumber7.xTestNGLatestPOC ```
-
 # Run the tests with Maven:
 ``` mvn clean test ```
 
